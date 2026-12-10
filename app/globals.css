@@ -1715,3 +1715,9 @@ button, a {
 @media(max-width:900px){.workspace-hero{grid-template-columns:1fr;padding-top:130px}.workspace-panel{min-height:330px}.workspace-grid{grid-template-columns:repeat(2,1fr)}.workspace-google{align-items:flex-start;flex-direction:column}}
 @media(max-width:900px){.workspace-systems-grid{grid-template-columns:1fr}.workspace-system-card{min-height:470px}.workspace-video-section{padding:58px 40px;grid-template-columns:1fr;gap:52px}.workspace-video-device{width:min(100%,360px)}}
 @media(max-width:600px){.legal-hero{padding-top:120px}.legal-content{padding-top:48px}.workspace-grid{grid-template-columns:1fr}.workspace-hero{gap:36px}.workspace-google{padding-top:70px;padding-bottom:70px}.workspace-ecosystem{padding-top:82px}.workspace-system-card{min-height:440px;padding:28px 22px}.workspace-system-card h3{font-size:clamp(2.5rem,13vw,4rem)}.workspace-video-section{width:100%;margin-top:82px;padding:54px 20px;border-radius:0}.workspace-video-copy h2{font-size:clamp(2.6rem,13vw,4rem)}.workspace-video-device{width:min(100%,330px);border-radius:32px}.workspace-video{border-radius:23px}}
+
+/* LearciNet: tablas en páginas legales */
+.legal-content .legal-table{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0}
+.legal-content table{width:100%;min-width:520px;border-collapse:collapse;font-size:.98rem;line-height:1.6;color:#41463e}
+.legal-content th,.legal-content td{padding:12px 14px;border:1px solid rgba(17,19,15,.12);text-align:left;vertical-align:top}
+.legal-content th{color:#11130f;font-weight:700;background:rgba(17,19,15,.04)}
