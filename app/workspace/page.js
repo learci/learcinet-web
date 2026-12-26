@@ -1,4 +1,5 @@
 import FuturisticShell from "@/components/FuturisticShell";
+import { siteData } from "@/data/siteData";
 import theme from "../page.module.css";
 import styles from "./page.module.css";
 
@@ -208,6 +209,15 @@ function FeatureIcon({ index }) {
   );
 }
 
+function PlanPrice({ plan }) {
+  return (
+    <p className={styles.planPrice}>
+      <strong>{plan.price}</strong>
+      <span>{plan.period}</span>
+    </p>
+  );
+}
+
 function ProductFeatures({ items }) {
   return (
     <ul className={styles.productFeatures}>
@@ -379,6 +389,8 @@ export default function WorkspacePage() {
               LearciNet Workspace.
             </p>
 
+            <PlanPrice plan={siteData.workspacePlans.smartMail} />
+
             <ProductFeatures items={smartMailFeatures} />
 
             <a
@@ -432,6 +444,8 @@ export default function WorkspacePage() {
               de gran escala. Gestiona múltiples remitentes, dominios,
               capacidad, seguridad y campañas desde una operación centralizada.
             </p>
+
+            <PlanPrice plan={siteData.workspacePlans.enterprise} />
 
             <ProductFeatures items={enterpriseFeatures} />
 
@@ -529,6 +543,8 @@ export default function WorkspacePage() {
           </p>
 
           <ProductFeatures items={enterpriseDemoFeatures} />
+
+          <PlanPrice plan={siteData.workspacePlans.enterprise} />
 
           <div className={theme.actions}>
             <a

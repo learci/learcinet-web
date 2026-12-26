@@ -143,12 +143,25 @@ export default function Home() {
 
         <section className={`${styles.container} ${styles.section} ${styles.pricing}`} id="planes" aria-labelledby="plans-title">
           <SectionHeading number="04" label="Planes flexibles" title={<span id="plans-title">Empieza a tu ritmo.<br /><em>Crece a tu medida.</em></span>} description="Elige un punto de partida. Definimos el alcance contigo después de conocer los objetivos de tu proyecto." />
+          {siteData.webPromo.active && <div className={styles.webPromo} data-enter>
+            <p>{siteData.webPromo.text}</p>
+            <p className={styles.webPromoTerms}>{siteData.webPromo.terms}</p>
+          </div>}
           <div className={styles.priceGrid}>{siteData.plans.map((plan, index) => <article key={plan.name} className={`${styles.priceCard} ${index === 1 ? styles.featured : ""}`} data-enter>
             <div className={styles.planTop}><p>{plan.name}</p>{index === 1 && <span>Más solicitado</span>}</div>
             <h3>{plan.price}</h3><p className={styles.planDescription}>{plan.description}</p>
             <ul>{plan.features.map((feature) => <li key={feature}><span aria-hidden="true">✓</span>{feature}</li>)}</ul>
             <a className={index === 1 ? styles.primaryButton : styles.outlineButton} href="/contact">Solicitar propuesta <Arrow /></a>
           </article>)}</div>
+          <div className={styles.workspaceStrip} data-enter>
+            <p className={styles.workspaceStripLead}>¿Solo necesitas enviar campañas?</p>
+            <ul className={styles.workspacePrices}>
+              {[siteData.workspacePlans.smartMail, siteData.workspacePlans.enterprise].map((plan) => <li key={plan.name}>
+                <span>{plan.name}</span><strong>{plan.price}</strong><small>{plan.period}</small>
+              </li>)}
+            </ul>
+            <a className={styles.secondaryLink} href="/workspace#sistemas">Comparar <Arrow /></a>
+          </div>
         </section>
 
         <section className={`${styles.container} ${styles.contact}`} id="contacto" aria-labelledby="contact-title" data-enter>

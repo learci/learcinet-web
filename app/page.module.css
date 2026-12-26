@@ -131,6 +131,16 @@
 .priceCard li { display: flex; gap: 12px; color: #c1cde0; margin-bottom: 14px; font-size: .875rem; }
 .priceCard li span { color: var(--accent); }
 .priceCard > a { margin-top: auto; }
+.webPromo { margin-bottom: 18px; padding: 18px 22px; border: 1px solid #427a89; border-radius: 12px; background: #17526833; }
+.webPromo p { margin: 0; color: #d9f6ff; font-size: 1rem; line-height: 1.6; }
+.webPromo .webPromoTerms { margin-top: 6px; color: var(--muted); font-size: .8125rem; }
+.workspaceStrip { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 32px; margin-top: 18px; padding: 18px 22px; border: 1px solid var(--line); border-radius: 12px; background: #0b1221; }
+.workspaceStripLead { margin: 0; color: #c1cde0; font-size: .9375rem; }
+.workspacePrices { display: flex; flex-wrap: wrap; gap: 8px 28px; list-style: none; padding: 0; margin: 0; }
+.workspacePrices li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; font-size: .875rem; color: var(--muted); }
+.workspacePrices strong { color: var(--ink); font-size: 1rem; font-weight: 600; }
+.workspacePrices small { font-size: .75rem; color: #8596b1; }
+.workspaceStrip .secondaryLink { margin-left: auto; }
 
 .contact { position: relative; isolation: isolate; overflow: hidden; padding: 80px 56px 88px; margin-bottom: 100px; border: 1px solid #35405d; border-radius: 20px; background: #0b1528; }
 .contactGlow { position: absolute; z-index: -1; inset: 0; background: radial-gradient(ellipse at 100% 90%, #3564ab66, transparent 55%), radial-gradient(ellipse at 90% 10%, #5340ac44, transparent 50%); }
@@ -215,6 +225,9 @@
   .projectArrow { width: 36px; height: 36px; }
   .process { grid-template-columns: 1fr; gap: 36px; }
   .priceGrid { grid-template-columns: 1fr; gap: 20px; }
+  .workspaceStrip { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .workspacePrices { flex-direction: column; gap: 8px; }
+  .workspaceStrip .secondaryLink { margin-left: 0; }
   .priceCard { padding: 28px; }
   .priceCard h3 { font-size: 1.9rem; }
   .contact { padding: 48px 26px; margin-bottom: 60px; }

@@ -147,6 +147,17 @@ export const siteData = {
     },
   ],
 
+  workspacePlans: {
+    smartMail: { name: "Smart Mail", price: "$384 MXN", period: "al mes · IVA incluido" },
+    enterprise: { name: "Smart Mail Enterprise", price: "$1,499 MXN", period: "al mes · IVA incluido" },
+  },
+
+  webPromo: {
+    active: false,
+    text: "En enero, tu página web incluye 2 meses de Smart Mail (valor de $768 MXN, IVA incluido).",
+    terms: "Válido al contratar del 1 al 31 de enero de 2027. Después, Smart Mail cuesta $384 MXN al mes, IVA incluido, si decides continuar.",
+  },
+
   contact: {
     email: "contacto@learcinet.com",
     phone: "+52 55 1368 1451",
