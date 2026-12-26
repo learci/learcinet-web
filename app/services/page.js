@@ -5,7 +5,7 @@ import styles from "./page.module.css";
 
 export const metadata = {
   title: "Servicios | LearciNet",
-  description: "Diseño web, comercio electrónico, dashboards, automatización, SEO y soporte tecnológico. Soluciones a la medida de tu negocio.",
+  description: "Diseño web, comercio electrónico, dashboards, automatización, SEO, soporte tecnológico y desarrollo de apps móviles. Soluciones a la medida de tu negocio.",
   alternates: { canonical: "/services" },
 };
 
@@ -56,6 +56,17 @@ const detailedServices = [
     features: ["Mantenimiento web", "Mejoras continuas", "Soporte técnico", "Consultoría"],
     outcome: "Soluciones estables que evolucionan con tu operación.",
   },
+  {
+    number: "07",
+    title: "Desarrollo de apps móviles",
+    intro: "Aplicaciones Android pensadas para resolver una necesidad concreta de tu negocio o comunidad.",
+    features: ["Diseño de la experiencia", "Desarrollo Android", "Panel de administración", "Publicación en Google Play"],
+    outcome: "Tu idea convertida en una app lista para tus usuarios.",
+    caseStudy: {
+      label: "Ver caso: Rodadas Mexas",
+      href: "https://play.google.com/store/apps/details?id=com.learcinet.rodadasmexas",
+    },
+  },
 ];
 
 const advantages = [
@@ -98,9 +109,9 @@ export default function ServicesPage() {
           <div className={styles.heroAside}><p>Conectamos diseño, tecnología y datos para resolver lo que tu negocio necesita hoy y preparar su siguiente paso.</p><a className={theme.primaryButton} href="/contact">Cuéntanos tu proyecto <Arrow /></a></div>
         </div>
         <div className={styles.capabilityStrip}>
-          <div className={styles.capabilityIntro}><span>01 — 06</span><p>Una visión integral.<br />Seis formas de avanzar.</p></div>
+          <div className={styles.capabilityIntro}><span>01 — 07</span><p>Una visión integral.<br />Siete formas de avanzar.</p></div>
           <nav className={styles.capabilityNav} aria-label="Explorar servicios">
-            {detailedServices.map((service, index) => <a key={service.number} href={`#servicio-${service.number}`}><span>{service.number}</span>{["Web", "Comercio", "Analítica", "Automatización", "SEO", "Soporte"][index]}<Arrow /></a>)}
+            {detailedServices.map((service, index) => <a key={service.number} href={`#servicio-${service.number}`}><span>{service.number}</span>{["Web", "Comercio", "Analítica", "Automatización", "SEO", "Soporte", "Apps"][index]}<Arrow /></a>)}
           </nav>
         </div>
       </section>
@@ -110,7 +121,7 @@ export default function ServicesPage() {
         <div className={styles.serviceList}>
           {detailedServices.map((service) => <article id={`servicio-${service.number}`} key={service.number} className={styles.service}>
             <div className={styles.serviceLead}><span className={styles.serviceNumber}>{service.number}</span><h3>{service.title}</h3><p>{service.intro}</p></div>
-            <div className={styles.serviceDetails}><p className={styles.detailLabel}>EN QUÉ PODEMOS AYUDARTE</p><ul>{service.features.map((feature) => <li key={feature}><span aria-hidden="true">+</span>{feature}</li>)}</ul></div>
+            <div className={styles.serviceDetails}><p className={styles.detailLabel}>EN QUÉ PODEMOS AYUDARTE</p><ul>{service.features.map((feature) => <li key={feature}><span aria-hidden="true">+</span>{feature}</li>)}</ul>{service.caseStudy && <a className={theme.secondaryLink} href={service.caseStudy.href} target="_blank" rel="noreferrer">{service.caseStudy.label} <Arrow /></a>}</div>
             <div className={styles.serviceOutcome}><p className={styles.detailLabel}>PARA TU NEGOCIO</p><p>{service.outcome}</p><a href="/contact" aria-label={`Consultar sobre ${service.title}`}>Hablemos <Arrow /></a></div>
           </article>)}
         </div>

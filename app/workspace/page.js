@@ -40,6 +40,12 @@ const enterpriseFeatures = [
   "Operación empresarial centralizada",
 ];
 
+const enterpriseDemoFeatures = [
+  "Conecta Google, Microsoft 365 y SMTP",
+  "Programa campañas y reparte la carga entre remitentes",
+  "Consulta capacidad, entregas y tendencias",
+];
+
 const whatsappFeatures = [
   "Campañas con plantillas",
   "Colas y reintentos automáticos",
@@ -397,7 +403,7 @@ export default function WorkspacePage() {
             <div className={styles.systemTop}>
               <span className={styles.enterpriseStatus}>
                 <i />
-                Enterprise · En evolución
+                Disponible ahora
               </span>
 
               <span className={styles.systemIndex}>
@@ -431,7 +437,7 @@ export default function WorkspacePage() {
 
             <a
               className={`${theme.primaryButton} ${styles.enterpriseButton}`}
-              href="https://workspace.learcinet.com/smart-mail-enterprise"
+              href="#enterprise-demo"
             >
               Conocer Enterprise <Arrow />
             </a>
@@ -501,6 +507,83 @@ export default function WorkspacePage() {
       </section>
 
       <section
+        className={`${theme.container} ${styles.enterpriseDemo}`}
+        id="enterprise-demo"
+        aria-labelledby="enterprise-demo-title"
+      >
+        <div className={styles.enterpriseDemoCopy}>
+          <p className={theme.eyebrow}>
+            <span>02 /</span> Smart Mail Enterprise
+          </p>
+
+          <h2 id="enterprise-demo-title">
+            Correo a escala.
+            <br />
+            <em>Con control total.</em>
+          </h2>
+
+          <p className={styles.enterpriseDemoText}>
+            Coordina remitentes, dominios y campañas de tu equipo desde un solo
+            lugar, con seguimiento de cada envío y reportes que puedes exportar
+            a Excel.
+          </p>
+
+          <ProductFeatures items={enterpriseDemoFeatures} />
+
+          <div className={theme.actions}>
+            <a
+              className={`${theme.primaryButton} ${styles.enterpriseButton}`}
+              href="https://wa.me/525513681451?text=Hola%20LearciNet%2C%20quiero%20una%20demo%20de%20Smart%20Mail%20Enterprise."
+              target="_blank"
+              rel="noreferrer"
+            >
+              Solicitar demo <Arrow />
+            </a>
+
+            <a
+              className={theme.secondaryLink}
+              href="https://workspace.learcinet.com/smart-mail-enterprise"
+            >
+              Entrar a Enterprise <Arrow />
+            </a>
+          </div>
+        </div>
+
+        <div className={`${styles.demo} ${styles.enterpriseVideo}`}>
+          <div className={styles.demoGlow} aria-hidden="true" />
+
+          <div className={styles.videoFrame}>
+            <div className={styles.videoTop}>
+              <EnterpriseIcon />
+              <span>
+                SMART MAIL
+                <small>ENTERPRISE</small>
+              </span>
+            </div>
+
+            <video
+              className={`${styles.video} ${styles.videoPortrait}`}
+              controls
+              playsInline
+              preload="none"
+              poster="/media/smart-mail-enterprise-poster.webp"
+              aria-label="Video de demostración de Smart Mail Enterprise"
+            >
+              <source
+                src="/media/smart-mail-enterprise-demo.mp4"
+                type="video/mp4"
+              />
+              Tu navegador no puede reproducir este video.{" "}
+              <a href="/media/smart-mail-enterprise-demo.mp4">
+                Abrir video de Smart Mail Enterprise
+              </a>
+              .
+            </video>
+          </div>
+        </div>
+      </section>
+
+      <section
         className={styles.featureBand}
         id="funcionalidades"
         aria-labelledby="features-title"
@@ -509,7 +592,7 @@ export default function WorkspacePage() {
           <div className={styles.sectionHeading}>
             <div>
               <p className={theme.eyebrow}>
-                <span>02 /</span> Funcionalidades
+                <span>03 /</span> Funcionalidades
               </p>
 
               <h2 id="features-title">

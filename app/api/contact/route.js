@@ -17,6 +17,7 @@ const SERVICES = new Set([
   "Automatización de procesos",
   "Dashboards y análisis de datos",
   "Reparación / mantenimiento de equipos",
+  "Desarrollo de app móvil",
   "Otro",
 ]);
 

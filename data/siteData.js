@@ -40,9 +40,22 @@ export const siteData = {
       description:
         "Diagnóstico, mantenimiento y acompañamiento para equipos, sistemas y necesidades digitales de operación.",
     },
+    {
+      title: "Desarrollo de apps móviles",
+      description:
+        "Aplicaciones Android para tu negocio o comunidad, desde la idea y el diseño hasta su publicación en Google Play.",
+    },
   ],
 
   projects: [
+    {
+      title: "Rodadas Mexas",
+      short: "RM",
+      type: "MOBILE APP",
+      category: "App Android · Comunidad biker",
+      year: "2026",
+      href: "https://play.google.com/store/apps/details?id=com.learcinet.rodadasmexas",
+    },
     {
       title: "SENTINELA",
       short: "S",
