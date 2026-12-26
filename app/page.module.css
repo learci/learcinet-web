@@ -126,6 +126,7 @@
 .planTop p { margin: 0; font-size: 1rem; }
 .planTop > span { font-size: .75rem; color: #a3edff; background: #17526855; border: 1px solid #427a89; border-radius: 4px; padding: 3px 8px; }
 .priceCard h3 { font-size: clamp(1.4rem, 2.1vw, 1.8rem); line-height: 1.35; font-weight: 550; letter-spacing: -.035em; margin-bottom: 16px; }
+.priceCard .priceNote { margin: -10px 0 16px; color: #8596b1; font-size: .75rem; line-height: 1.5; letter-spacing: .02em; }
 .planDescription { color: var(--muted); font-size: 1rem; line-height: 1.7; }
 .priceCard ul { list-style: none; padding: 24px 0 12px; margin: 8px 0 28px; border-top: 1px solid var(--line); }
 .priceCard li { display: flex; gap: 12px; color: #c1cde0; margin-bottom: 14px; font-size: .875rem; }

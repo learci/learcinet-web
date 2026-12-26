@@ -149,7 +149,7 @@ export default function Home() {
           </div>}
           <div className={styles.priceGrid}>{siteData.plans.map((plan, index) => <article key={plan.name} className={`${styles.priceCard} ${index === 1 ? styles.featured : ""}`} data-enter>
             <div className={styles.planTop}><p>{plan.name}</p>{index === 1 && <span>Más solicitado</span>}</div>
-            <h3>{plan.price}</h3><p className={styles.planDescription}>{plan.description}</p>
+            <h3>{plan.price}</h3>{plan.priceNote && <p className={styles.priceNote}>{plan.priceNote}</p>}<p className={styles.planDescription}>{plan.description}</p>
             <ul>{plan.features.map((feature) => <li key={feature}><span aria-hidden="true">✓</span>{feature}</li>)}</ul>
             <a className={index === 1 ? styles.primaryButton : styles.outlineButton} href="/contact">Solicitar propuesta <Arrow /></a>
           </article>)}</div>

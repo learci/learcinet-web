@@ -113,6 +113,7 @@ export const siteData = {
     {
       name: "Esencial",
       price: "Desde $2,500 MXN",
+      priceNote: "IVA incluido",
       description: "Para profesionales y negocios que necesitan una presencia clara.",
       features: [
         "Landing page profesional",
@@ -124,6 +125,7 @@ export const siteData = {
     {
       name: "Profesional",
       price: "Desde $5,000 MXN",
+      priceNote: "IVA incluido",
       description: "Para empresas que necesitan contenido, captación y crecimiento.",
       features: [
         "Sitio de hasta 6 secciones",
@@ -148,14 +150,14 @@ export const siteData = {
   ],
 
   workspacePlans: {
-    smartMail: { name: "Smart Mail", price: "$384 MXN", period: "al mes · IVA incluido" },
-    enterprise: { name: "Smart Mail Enterprise", price: "$1,499 MXN", period: "al mes · IVA incluido" },
+    smartMail: { name: "Smart Mail", price: "$384 MXN", period: "al mes por usuario · IVA incluido" },
+    enterprise: { name: "Smart Mail Enterprise", price: "$1,499 MXN", period: "al mes por usuario · IVA incluido" },
   },
 
   webPromo: {
     active: false,
-    text: "En enero, tu página web incluye 2 meses de Smart Mail (valor de $768 MXN, IVA incluido).",
-    terms: "Válido al contratar del 1 al 31 de enero de 2027. Después, Smart Mail cuesta $384 MXN al mes, IVA incluido, si decides continuar.",
+    text: "En enero, tu página web incluye 2 meses de Smart Mail para 1 usuario (valor de $768 MXN, IVA incluido).",
+    terms: "Válido al contratar del 1 al 31 de enero de 2027. Después, Smart Mail cuesta $384 MXN al mes por usuario, IVA incluido, si decides continuar.",
   },
 
   contact: {
