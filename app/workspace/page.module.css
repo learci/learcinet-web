@@ -964,6 +964,105 @@
 }
 
 /* =========================================================
+   ENTERPRISE DEMO
+========================================================= */
+
+.enterpriseDemo {
+  --card-accent: #987cff;
+  --card-accent-rgb: 152, 124, 255;
+
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 90px;
+  align-items: center;
+
+  padding-block: 90px;
+
+  border-top: 1px solid var(--line);
+}
+
+.enterpriseDemoCopy {
+  min-width: 0;
+}
+
+.enterpriseDemo .enterpriseDemoCopy > p:first-child > span {
+  color: var(--card-accent);
+}
+
+.enterpriseDemo h2 em {
+  color: #b7a6ff;
+}
+
+.page .enterpriseDemoText {
+  max-width: 540px;
+
+  margin: 28px 0 30px;
+
+  color: var(--muted);
+
+  font-size: 1.0625rem;
+  line-height: 1.85;
+}
+
+.enterpriseDemo .productFeatures {
+  grid-template-columns: 1fr;
+
+  max-width: 540px;
+
+  gap: 14px;
+}
+
+.enterpriseDemo .productFeatures li {
+  font-size: 0.95rem;
+}
+
+.enterpriseDemo .enterpriseButton {
+  margin-top: 0;
+
+  align-self: center;
+}
+
+.enterpriseVideo .demoGlow {
+  background:
+    radial-gradient(
+      ellipse at 50% 50%,
+      rgba(126, 93, 255, 0.3),
+      transparent 60%
+    );
+}
+
+.enterpriseVideo .videoFrame {
+  border-color: #6e5cb3;
+
+  background:
+    linear-gradient(
+      145deg,
+      #241d4a,
+      #0b0d22 60%
+    );
+
+  box-shadow:
+    0 25px 70px #0005,
+    0 0 40px rgba(126, 93, 255, 0.12);
+}
+
+.enterpriseVideo .videoTop {
+  color: #d6ccff;
+}
+
+.enterpriseVideo .videoTop svg {
+  color: #ad92ff;
+}
+
+.enterpriseVideo .videoTop small {
+  color: #a79bd6;
+}
+
+.video.videoPortrait {
+  aspect-ratio: 9 / 16;
+}
+
+/* =========================================================
    FUNCTIONALITIES
 ========================================================= */
 
@@ -1245,6 +1344,10 @@
     gap: 40px;
   }
 
+  .enterpriseDemo {
+    gap: 40px;
+  }
+
   .features {
     grid-template-columns:
       repeat(2, minmax(0, 1fr));
@@ -1368,6 +1471,14 @@
 
   .ecosystemFoot p {
     text-align: center;
+  }
+
+  .enterpriseDemo {
+    grid-template-columns: 1fr;
+
+    gap: 42px;
+
+    padding-block: 60px;
   }
 
   .section {

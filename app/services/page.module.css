@@ -14,6 +14,8 @@
 .capabilityNav a svg { width: 15px; height: 15px; margin-left: auto; color: #6991b4; transition: transform .2s; }
 .capabilityNav a:hover { color: var(--accent); }
 .capabilityNav a:hover svg { transform: translate(2px, -2px); }
+/* Un último enlace solo en su fila ocupa todo el ancho. */
+.capabilityNav a:last-child:nth-child(3n + 1) { grid-column: 1 / -1; }
 .sectionIntro { margin-bottom: 44px; }
 .page .catalog { padding-bottom: 80px; }
 .service { display: grid; grid-template-columns: 1.3fr 1fr .85fr; gap: 50px; padding: 42px 12px; border-top: 1px solid var(--line); transition: background .25s; }
@@ -88,6 +90,8 @@
   .capabilityIntro { display: flex; align-items: center; gap: 22px; }
   .capabilityIntro p { margin: 0; }
   .capabilityNav { grid-template-columns: 1fr 1fr; gap: 4px 24px; }
+  .capabilityNav a:last-child:nth-child(3n + 1) { grid-column: auto; }
+  .capabilityNav a:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .service { grid-template-columns: 1fr; gap: 28px; padding: 32px 0; }
   .service h3 { font-size: 1.65rem; }
   .serviceOutcome { flex-direction: column; gap: 12px; }

@@ -18,6 +18,7 @@ function ServiceIcon({ index }) {
     "m13 2-9 12h7l-1 8 10-13h-7l1-7Z",
     "M15 15l6 6M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z",
     "M4 4h16v12H4zM8 21h8m-4-5v5M8 8h8m-8 4h5",
+    "M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm3 16h2",
   ];
   return <svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d={paths[index]} stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" /></svg>;
 }
@@ -87,10 +88,11 @@ export default function Home() {
           <div className={styles.heroCopy}>
             <p className={styles.eyebrow}><span className={styles.labelLine} /> Estudio digital · Ciudad de México</p>
             <h1 id="hero-title">Tu siguiente<br />gran paso.<br /><span>En digital.</span></h1>
-            <p className={styles.heroDescription}>Diseño web, automatización y datos para llevar tu negocio más lejos. Convertimos tus ideas en herramientas que trabajan contigo.</p>
+            <p className={styles.heroDescription}>Páginas web, apps, correo empresarial y automatización para llevar tu negocio más lejos. Convertimos tus ideas en herramientas que trabajan contigo.</p>
             <div className={styles.actions}>
               <a className={styles.primaryButton} href="/contact">Hablemos de tu proyecto <Arrow /></a>
               <a className={styles.secondaryLink} href="#proyectos">Explorar proyectos <Arrow diagonal={false} /></a>
+              <a className={styles.secondaryLink} href="/workspace">Conocer Smart Mail <Arrow /></a>
             </div>
             <div className={styles.heroNote}><span>Diseñamos con intención.</span><span>Construimos para crecer.</span></div>
           </div>
@@ -120,7 +122,10 @@ export default function Home() {
           <div className={`${styles.container} ${styles.section}`}>
             <SectionHeading number="02" label="Trabajo seleccionado" title={<span id="projects-title">Ideas que ya<br /><em>tomaron forma.</em></span>} description="Diseño, datos y automatización aplicados a necesidades reales. Conoce algunas de las soluciones de LearciNet." />
             <div className={styles.projectList}>
-              {siteData.projects.map((project, index) => <a className={styles.projectRow} key={project.title} href="/contact" aria-label={`Consultar sobre ${project.title}`} data-enter>
+              {siteData.projects.map((project, index) => <a className={styles.projectRow} key={project.title} data-enter
+                {...(project.href
+                  ? { href: project.href, target: "_blank", rel: "noreferrer", "aria-label": `Ver ${project.title} en Google Play` }
+                  : { href: "/contact", "aria-label": `Consultar sobre ${project.title}` })}>
                 <span className={styles.projectIndex}>0{index + 1}</span>
                 <span className={`${styles.projectMonogram} ${styles[`projectTone${index}`]}`} aria-hidden="true">{project.short}</span>
                 <div className={styles.projectName}><span>{project.category}</span><h3>{project.title}</h3></div>
