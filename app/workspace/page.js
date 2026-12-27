@@ -209,11 +209,12 @@ function FeatureIcon({ index }) {
   );
 }
 
-function PlanPrice({ plan }) {
+function PlanPrice({ plan, note }) {
   return (
     <p className={styles.planPrice}>
       <strong>{plan.price}</strong>
       <span>{plan.period}</span>
+      {note && <span style={{ flexBasis: "100%" }}>{note}</span>}
     </p>
   );
 }
@@ -389,7 +390,10 @@ export default function WorkspacePage() {
               LearciNet Workspace.
             </p>
 
-            <PlanPrice plan={siteData.workspacePlans.smartMail} />
+            <PlanPrice
+              plan={siteData.workspacePlans.smartMail}
+              note="Pruébalo 3 días, sin tarjeta."
+            />
 
             <ProductFeatures items={smartMailFeatures} />
 
