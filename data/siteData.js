@@ -155,9 +155,9 @@ export const siteData = {
   },
 
   webPromo: {
-    active: false,
-    text: "En enero, tu página web incluye 2 meses de Smart Mail para 1 usuario (valor de $768 MXN, IVA incluido).",
-    terms: "Válido al contratar del 1 al 31 de enero de 2027. Después, Smart Mail cuesta $384 MXN al mes por usuario, IVA incluido, si decides continuar.",
+    active: true,
+    text: "Tu página web incluye 2 meses de Smart Mail para 1 usuario (valor de $768 MXN, IVA incluido).",
+    terms: "Recibes tu código al confirmarse tu depósito y lo activas cuando quieras, sin tarjeta. Después, Smart Mail cuesta $384 MXN al mes por usuario, IVA incluido, si decides continuar.",
   },
 
   contact: {
