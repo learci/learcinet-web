@@ -93,19 +93,7 @@
   font-size: 1.25rem;
 }
 
-.shell :global(.logo-mark) {
-  border-radius: 10px;
-
-  background: linear-gradient(
-    140deg,
-    #99f1ff,
-    #5884ff
-  );
-
-  color: #071020;
-
-  box-shadow: 0 0 28px #58baff20;
-}
+.shell :global(.logo) { --logo-1: #2fd0ff; --logo-2: #3b8bff; --logo-3: #9b7bff; --logo-net-1: #5cdcff; --logo-net-2: #3b9bff; }
 
 .shell :global(.main-nav) {
   gap: 17px;

@@ -1,12 +1,12 @@
 import { siteData } from "@/data/siteData";
+import BrandLogo from "@/components/BrandLogo";
 
 export default function SiteFooter() {
   return (
     <footer className="footer">
       <div className="footer-top">
         <a href="/" className="logo footer-logo" aria-label="LearciNet, inicio">
-          <span className="logo-mark">L</span>
-          <span>LearciNet</span>
+          <BrandLogo id="footer-logo" />
         </a>
         <p>Soluciones digitales, automatización e inteligencia aplicada para empresas y profesionales.</p>
         <div className="footer-links">
