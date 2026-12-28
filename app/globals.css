@@ -1708,3 +1708,13 @@ button, a {
 .legal-content table{width:100%;min-width:520px;border-collapse:collapse;font-size:.98rem;line-height:1.6;color:#41463e}
 .legal-content th,.legal-content td{padding:12px 14px;border:1px solid rgba(17,19,15,.12);text-align:left;vertical-align:top}
 .legal-content th{color:#11130f;font-weight:700;background:rgba(17,19,15,.04)}
+
+/* Encabezado de páginas claras (Términos y Privacidad) en ventanas medianas */
+@media (min-width: 1001px) and (max-width: 1240px) {
+  .main-nav {
+    gap: 16px;
+  }
+  .site-header .nav-cta.desktop-only {
+    display: none;
+  }
+}
