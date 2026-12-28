@@ -263,6 +263,11 @@ export default function CvView({ cv }) {
               <img src={cv.photo} alt={`Retrato de ${cv.name}`} width="480" height="480" />
             </div>
           ) : null}
+          {reduced ? null : (
+            <button type="button" className={`${styles.textButton} ${styles.pause}`} onClick={() => setPaused(!paused)}>
+              {paused ? "Activar efectos" : "Pausar efectos"}
+            </button>
+          )}
         </section>
 
         <section className={styles.metrics} aria-label="Resultados">
@@ -441,11 +446,6 @@ export default function CvView({ cv }) {
 
       <footer className={styles.footer}>
         <span>Actualizado: {cv.updated}</span>
-        {reduced ? null : (
-          <button type="button" className={styles.textButton} onClick={() => setPaused(!paused)}>
-            {paused ? "Activar efectos" : "Pausar efectos"}
-          </button>
-        )}
       </footer>
 
       <div className={styles.filter} role="status" data-show={Boolean(skill)}>
