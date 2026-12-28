@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { siteData } from "@/data/siteData";
+import BrandLogo from "@/components/BrandLogo";
 
 function ArrowUpRight({ size = 18 }) {
   return (
@@ -43,8 +44,7 @@ export default function SiteHeader() {
   return (
     <header className="site-header unified-header">
       <a href="/" className="logo header-logo" aria-label="LearciNet, inicio">
-        <span className="logo-mark">L</span>
-        <span>LearciNet</span>
+        <BrandLogo id="header-logo" />
       </a>
 
       <nav className={`main-nav ${open ? "is-open" : ""}`} aria-label="Navegación principal">

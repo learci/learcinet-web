@@ -61,16 +61,16 @@ button, a {
   letter-spacing: -0.04em;
 }
 
-.logo-mark {
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: var(--ink);
-  color: var(--accent);
-  font-weight: 800;
+.logo {
+  color: #071a4d;
+  --logo-1: #00b4f5;
+  --logo-2: #0a66ff;
+  --logo-3: #7a5cff;
+  --logo-net-1: #0a84ff;
+  --logo-net-2: #0057f0;
 }
+.brand-logo { display: block; width: auto; height: 38px; }
+@media (max-width: 700px) { .brand-logo { height: 34px; } }
 
 .main-nav {
   display: flex;
@@ -1408,19 +1408,6 @@ button, a {
 
 .header-logo:hover {
   transform: translateY(-2px);
-}
-
-.header-logo .logo-mark {
-  transition:
-    transform 220ms ease,
-    background 220ms ease,
-    color 220ms ease;
-}
-
-.header-logo:hover .logo-mark {
-  transform: rotate(-8deg) scale(1.06);
-  background: var(--accent);
-  color: var(--ink);
 }
 
 .menu-button {

@@ -29,7 +29,7 @@
 /* Shared navigation and footer retain their existing links and mobile behavior. */
 .shell :global(.site-header) { width: min(calc(100% - 48px), 1400px); height: 76px; padding-inline: 24px; background: rgba(8, 13, 24, .86); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 8px 32px #0002; }
 .shell :global(.logo) { color: var(--ink); letter-spacing: -.045em; font-size: 1.25rem; }
-.shell :global(.logo-mark) { border-radius: 10px; background: linear-gradient(140deg, #99f1ff, #5884ff); color: #071020; box-shadow: 0 0 28px #58baff20; }
+.shell :global(.logo) { --logo-1: #2fd0ff; --logo-2: #3b8bff; --logo-3: #9b7bff; --logo-net-1: #5cdcff; --logo-net-2: #3b9bff; }
 .shell :global(.main-nav) { gap: 17px; }
 .shell :global(.main-nav > a:not(.nav-cta)) { color: #b0bcd0; font-size: .875rem; }
 .shell :global(.main-nav > a:not(.nav-cta):hover) { color: white; }

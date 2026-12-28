@@ -13,6 +13,7 @@ export const metadata = {
     title: "LearciNet | Soluciones digitales",
     description: "Diseño web, automatización, analítica y herramientas empresariales en la nube.",
   },
+  twitter: { card: "summary_large_image" },
   alternates: {
     canonical: "/",
   },
