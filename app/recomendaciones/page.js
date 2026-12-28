@@ -30,6 +30,7 @@ export const metadata = {
       "Productos seleccionados, promociones y oportunidades disponibles en Mercado Libre.",
     url: "/recomendaciones",
     type: "website",
+    images: ["/opengraph-image.png"],
   },
 };
 
