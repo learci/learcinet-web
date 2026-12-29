@@ -1,3 +1,4 @@
+import ReactiveText from "@/components/fx/ReactiveText";
 import FuturisticShell from "@/components/FuturisticShell";
 import { siteData } from "@/data/siteData";
 import theme from "../page.module.css";
@@ -101,11 +102,17 @@ const faqs = [
 
 export default function ServicesPage() {
   return (
-    <FuturisticShell className={styles.page}>
+    <FuturisticShell
+      className={styles.page}
+      effects={{
+        glow: `.${styles.service}, .${styles.cta}, .${styles.principleList} > article, .${styles.faq}`,
+        row: `.${styles.service}, .${styles.principleList} > article, .${styles.methodGrid} > li`,
+      }}
+    >
       <section className={`${theme.container} ${styles.hero}`} aria-labelledby="services-title">
         <p className={theme.eyebrow}><span>LEARCINET /</span> Servicios digitales</p>
         <div className={styles.heroGrid}>
-          <h1 id="services-title">Lo que imaginas.<br /><span>Lo que construimos.</span></h1>
+          <h1 id="services-title"><ReactiveText text="Lo que imaginas." enter="load" /><br /><span><ReactiveText text="Lo que construimos." enter="load" delay={200} /></span></h1>
           <div className={styles.heroAside}><p>Conectamos diseño, tecnología y datos para resolver lo que tu negocio necesita hoy y preparar su siguiente paso.</p><a className={theme.primaryButton} href="/contact">Cuéntanos tu proyecto <Arrow /></a></div>
         </div>
         <div className={styles.capabilityStrip}>
@@ -117,7 +124,7 @@ export default function ServicesPage() {
       </section>
 
       <section className={`${theme.container} ${styles.catalog}`} id="catalogo" aria-labelledby="catalog-title">
-        <div className={styles.sectionIntro}><p className={theme.eyebrow}><span>01 /</span> Nuestras capacidades</p><h2 id="catalog-title">Cada reto tiene<br /><em>su punto de partida.</em></h2></div>
+        <div className={styles.sectionIntro}><p className={theme.eyebrow}><span>01 /</span> Nuestras capacidades</p><h2 id="catalog-title"><ReactiveText text="Cada reto tiene" /><br /><em><ReactiveText text="su punto de partida." delay={200} /></em></h2></div>
         <div className={styles.serviceList}>
           {detailedServices.map((service) => <article id={`servicio-${service.number}`} key={service.number} className={styles.service}>
             <div className={styles.serviceLead}><span className={styles.serviceNumber}>{service.number}</span><h3>{service.title}</h3><p>{service.intro}</p></div>
@@ -129,25 +136,25 @@ export default function ServicesPage() {
 
       <section className={`${theme.container} ${styles.statement}`} aria-labelledby="difference-title">
         <div className={styles.statementArt} aria-hidden="true"><img src="/images/learcinet-orbit.webp" alt="" width="1024" height="1024" loading="lazy" /></div>
-        <div className={styles.statementCopy}><p className={theme.eyebrow}>Nuestra diferencia</p><h2 id="difference-title">Diseño que conecta.<br /><em>Tecnología que resuelve.</em></h2><p>Combinamos comunicación visual, análisis de procesos y desarrollo técnico. Creamos soluciones que se ven bien y funcionan en el trabajo cotidiano.</p><p>Desde una web hasta una automatización, cuidamos el desempeño, las reglas de operación y la facilidad de uso.</p><a className={theme.secondaryLink} href="/contact">Conversar sobre un proyecto <Arrow /></a></div>
+        <div className={styles.statementCopy}><p className={theme.eyebrow}>Nuestra diferencia</p><h2 id="difference-title"><ReactiveText text="Diseño que conecta." /><br /><em><ReactiveText text="Tecnología que resuelve." delay={200} /></em></h2><p>Combinamos comunicación visual, análisis de procesos y desarrollo técnico. Creamos soluciones que se ven bien y funcionan en el trabajo cotidiano.</p><p>Desde una web hasta una automatización, cuidamos el desempeño, las reglas de operación y la facilidad de uso.</p><a className={theme.secondaryLink} href="/contact">Conversar sobre un proyecto <Arrow /></a></div>
       </section>
 
       <section className={styles.methodBand} id="metodo" aria-labelledby="method-title"><div className={`${theme.container} ${styles.section}`}>
-        <div className={styles.twoColumnHeading}><div><p className={theme.eyebrow}><span>02 /</span> Cómo trabajamos</p><h2 id="method-title">Un camino claro.<br /><em>De principio a fin.</em></h2></div><p>Sabes qué estamos construyendo, en qué etapa estamos y qué sigue. Revisamos contigo cada entrega.</p></div>
+        <div className={styles.twoColumnHeading}><div><p className={theme.eyebrow}><span>02 /</span> Cómo trabajamos</p><h2 id="method-title"><ReactiveText text="Un camino claro." /><br /><em><ReactiveText text="De principio a fin." delay={200} /></em></h2></div><p>Sabes qué estamos construyendo, en qué etapa estamos y qué sigue. Revisamos contigo cada entrega.</p></div>
         <ol className={styles.methodGrid}>{siteData.process.map((step, index) => <li key={step.title}><span className={styles.methodNumber}>0{index + 1}</span><h3>{step.title}</h3><p>{step.description}</p></li>)}</ol>
       </div></section>
 
       <section className={`${theme.container} ${styles.section} ${styles.principles}`} aria-labelledby="principles-title">
-        <div><p className={theme.eyebrow}><span>03 /</span> Nuestros principios</p><h2 id="principles-title">Lo que puedes<br /><em>esperar de nosotros.</em></h2></div>
+        <div><p className={theme.eyebrow}><span>03 /</span> Nuestros principios</p><h2 id="principles-title"><ReactiveText text="Lo que puedes" /><br /><em><ReactiveText text="esperar de nosotros." delay={200} /></em></h2></div>
         <div className={styles.principleList}>{advantages.map(([title, text], index) => <article key={title}><span>0{index + 1}</span><div><h3>{title}</h3><p>{text}</p></div></article>)}</div>
       </section>
 
       <section className={`${theme.container} ${styles.faqSection}`} id="preguntas" aria-labelledby="faq-title">
-        <div><p className={theme.eyebrow}><span>04 /</span> Preguntas frecuentes</p><h2 id="faq-title">Antes de<br /><em>dar el primer paso.</em></h2><p className={styles.faqIntro}>Resolvamos algunas dudas. Si tu proyecto necesita algo distinto, conversemos.</p></div>
+        <div><p className={theme.eyebrow}><span>04 /</span> Preguntas frecuentes</p><h2 id="faq-title"><ReactiveText text="Antes de" /><br /><em><ReactiveText text="dar el primer paso." delay={200} /></em></h2><p className={styles.faqIntro}>Resolvamos algunas dudas. Si tu proyecto necesita algo distinto, conversemos.</p></div>
         <div className={styles.faqList}>{faqs.map((faq, index) => <details key={faq.q} name="services-faq" open={index === 0} className={styles.faq}><summary><span>{String(index + 1).padStart(2, "0")}</span><h3>{faq.q}</h3><span className={styles.faqToggle} aria-hidden="true" /></summary><p>{faq.a}</p></details>)}</div>
       </section>
 
-      <section className={`${theme.container} ${styles.cta}`} aria-labelledby="services-cta-title"><div><p className={theme.eyebrow}>Tu siguiente proyecto</p><h2 id="services-cta-title">Démosle forma<br /><span>a tu idea.</span></h2></div><div><p>Cuéntanos dónde estás y a dónde quieres llegar. Construyamos una solución que tenga sentido para tu negocio.</p><a className={theme.primaryButton} href="/contact">Solicitar propuesta <Arrow /></a></div></section>
+      <section className={`${theme.container} ${styles.cta}`} aria-labelledby="services-cta-title"><div><p className={theme.eyebrow}>Tu siguiente proyecto</p><h2 id="services-cta-title"><ReactiveText text="Démosle forma" /><br /><span><ReactiveText text="a tu idea." delay={200} /></span></h2></div><div><p>Cuéntanos dónde estás y a dónde quieres llegar. Construyamos una solución que tenga sentido para tu negocio.</p><a className={theme.primaryButton} href="/contact">Solicitar propuesta <Arrow /></a></div></section>
     </FuturisticShell>
   );
 }

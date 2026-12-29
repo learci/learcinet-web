@@ -1,3 +1,6 @@
+import PageFx from "@/components/fx/PageFx";
+import fx from "@/components/fx/fx.module.css";
+import ReactiveText from "@/components/fx/ReactiveText";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import { siteData } from "@/data/siteData";
@@ -187,7 +190,14 @@ export default function ContactPage() {
   }
 
   return (
-    <div className={styles.shell}>
+    <div className={`${styles.shell} ${fx.root}`}>
+      <PageFx select={{
+        card: `.${styles.contactCard}`,
+        glow: `.${styles.finalCta}`,
+        plain: `.${styles.heroPanel}`,
+        line: `.${styles.steps}`,
+        magnet: `.${styles.primaryButton}`,
+      }} />
       <a className={styles.skipLink} href="#contenido">
         Saltar al contenido
       </a>
@@ -206,11 +216,7 @@ export default function ContactPage() {
                 Contacto · LearciNet
               </p>
 
-              <h1 id="contact-title">
-                ¿Tienes una idea?
-                <br />
-                <span>Hagámosla realidad.</span>
-              </h1>
+              <h1 id="contact-title"><ReactiveText text="¿Tienes una idea?" enter="load" /><br /><span><ReactiveText text="Hagámosla realidad." enter="load" delay={200} gradient /></span></h1>
 
               <p className={styles.heroDescription}>
                 Cuéntanos qué quieres construir, mejorar o automatizar.
@@ -249,13 +255,7 @@ export default function ContactPage() {
               <div className={styles.panelContent}>
                 <span className={styles.panelIndex}>01 — CONVERSEMOS</span>
 
-                <h2>
-                  El siguiente
-                  <br />
-                  proyecto puede
-                  <br />
-                  empezar aquí.
-                </h2>
+                <h2><ReactiveText text="El siguiente" /><br /><ReactiveText text="proyecto puede" delay={200} /><br /><ReactiveText text="empezar aquí." delay={400} /></h2>
 
                 <p>
                   Diseño web, automatización, aplicaciones y datos conectados a
@@ -290,11 +290,7 @@ export default function ContactPage() {
                   <span>01 /</span> Canales de contacto
                 </p>
 
-                <h2>
-                  Elige cómo
-                  <br />
-                  <em>empezamos.</em>
-                </h2>
+                <h2><ReactiveText text="Elige cómo" /><br /><em><ReactiveText text="empezamos." delay={200} /></em></h2>
               </div>
 
               <p className={styles.sectionDescription}>
@@ -358,11 +354,7 @@ export default function ContactPage() {
                 <span>02 /</span> Qué sucede después
               </p>
 
-              <h2>
-                Una conversación.
-                <br />
-                <em>Un camino claro.</em>
-              </h2>
+              <h2><ReactiveText text="Una conversación." /><br /><em><ReactiveText text="Un camino claro." delay={200} /></em></h2>
             </div>
 
             <ol className={styles.steps}>
@@ -409,11 +401,7 @@ export default function ContactPage() {
           <div className={styles.ctaContent}>
             <p className={styles.ctaEyebrow}>TU SIGUIENTE PASO</p>
 
-            <h2>
-              Construyamos algo
-              <br />
-              <span>que valga la pena.</span>
-            </h2>
+            <h2><ReactiveText text="Construyamos algo" /><br /><span><ReactiveText text="que valga la pena." delay={200} /></span></h2>
 
             <p>
               Una idea puede empezar con un mensaje.
