@@ -1,3 +1,6 @@
+import PageFx from "@/components/fx/PageFx";
+import fx from "@/components/fx/fx.module.css";
+import ReactiveText from "@/components/fx/ReactiveText";
 import Link from "next/link";
 
 import SiteFooter from "@/components/SiteFooter";
@@ -391,9 +394,7 @@ function FilterPanel({
             Encuentra lo que buscas
           </p>
 
-          <h2 id="catalog-filters-title">
-            Filtra las recomendaciones
-          </h2>
+          <h2 id="catalog-filters-title"><ReactiveText text="Filtra las recomendaciones" />{" "}</h2>
         </div>
 
         <span>
@@ -683,7 +684,11 @@ export default async function RecommendationsPage({
       "recommended";
 
   return (
-  <div className={styles.page}>
+  <div className={`${styles.page} ${fx.root}`}>
+      <PageFx select={{
+        card: `.${styles.productCard}`,
+        plain: `.${styles.heroPanel}`,
+      }} />
     <SiteHeader />
 
     <main>
@@ -704,13 +709,7 @@ export default async function RecommendationsPage({
               Mercado Libre
             </p>
 
-            <h1>
-              Productos que vale la
-              pena{" "}
-              <span>
-                descubrir.
-              </span>
-            </h1>
+            <h1><ReactiveText text="Productos que vale la pena" enter="load" />{" "}<span><ReactiveText text="descubrir." enter="load" delay={200} gradient />{" "}</span></h1>
 
             <p
               className={
@@ -810,10 +809,7 @@ export default async function RecommendationsPage({
                   actualizado
                 </p>
 
-                <h2>
-                  Recomendaciones
-                  disponibles
-                </h2>
+                <h2><ReactiveText text="Recomendaciones disponibles" />{" "}</h2>
               </div>
 
               <span>

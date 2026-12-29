@@ -1,0 +1,7 @@
+.canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; pointer-events: none; transition: opacity .9s ease; }
+.canvas[data-ready="true"] { opacity: 1; pointer-events: auto; cursor: grab; }
+.canvas[data-dragging="true"] { cursor: grabbing; }
+
+/* Al aparecer el 3D se desvanece la imagen fija. */
+:has(> .canvas) > img { transition: opacity .9s ease; }
+:has(> .canvas[data-ready="true"]) > img { opacity: 0; }

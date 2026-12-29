@@ -1,3 +1,4 @@
+import ReactiveText from "@/components/fx/ReactiveText";
 import FuturisticShell from "@/components/FuturisticShell";
 import { siteData } from "@/data/siteData";
 import theme from "../page.module.css";
@@ -236,7 +237,14 @@ function ProductFeatures({ items }) {
 
 export default function WorkspacePage() {
   return (
-    <FuturisticShell className={styles.page}>
+    <FuturisticShell
+      className={styles.page}
+      effects={{
+        plain: `.${styles.productSystem}`,
+        card: `.${styles.features} > article`,
+        glow: `.${styles.closing}, .${styles.access}`,
+      }}
+    >
       <section
         className={`${theme.container} ${styles.hero}`}
         aria-labelledby="workspace-title"
@@ -246,11 +254,7 @@ export default function WorkspacePage() {
             <span>LEARCINET /</span> Workspace
           </p>
 
-          <h1 id="workspace-title">
-            Tus herramientas.
-            <br />
-            <span>Un solo lugar.</span>
-          </h1>
+          <h1 id="workspace-title"><ReactiveText text="Tus herramientas." enter="load" /><br /><span><ReactiveText text="Un solo lugar." enter="load" delay={200} gradient /></span></h1>
 
           <p className={styles.heroDescription}>
             Administra tus comunicaciones, campañas, usuarios y procesos dentro
@@ -322,9 +326,7 @@ export default function WorkspacePage() {
             <p className={styles.detailLabel}>
               SMART MAIL EN ACCIÓN
             </p>
-            <h2 id="smart-mail-video-title">
-              Conócelo en 40 segundos.
-            </h2>
+            <h2 id="smart-mail-video-title"><ReactiveText text="Conócelo en 40 segundos." />{" "}</h2>
           </div>
         </div>
       </section>
@@ -340,11 +342,7 @@ export default function WorkspacePage() {
               <span>01 /</span> El ecosistema
             </p>
 
-            <h2 id="systems-title">
-              Un Workspace.
-              <br />
-              <em>Más posibilidades.</em>
-            </h2>
+            <h2 id="systems-title"><ReactiveText text="Un Workspace." /><br /><em><ReactiveText text="Más posibilidades." delay={200} /></em></h2>
           </div>
 
           <p>
@@ -534,11 +532,7 @@ export default function WorkspacePage() {
             <span>02 /</span> Smart Mail Enterprise
           </p>
 
-          <h2 id="enterprise-demo-title">
-            Correo a escala.
-            <br />
-            <em>Con control total.</em>
-          </h2>
+          <h2 id="enterprise-demo-title"><ReactiveText text="Correo a escala." /><br /><em><ReactiveText text="Con control total." delay={200} /></em></h2>
 
           <p className={styles.enterpriseDemoText}>
             Coordina remitentes, dominios y campañas de tu equipo desde un solo
@@ -615,11 +609,7 @@ export default function WorkspacePage() {
                 <span>03 /</span> Funcionalidades
               </p>
 
-              <h2 id="features-title">
-                Una base conectada.
-                <br />
-                <em>Para operar y crecer.</em>
-              </h2>
+              <h2 id="features-title"><ReactiveText text="Una base conectada." /><br /><em><ReactiveText text="Para operar y crecer." delay={200} /></em></h2>
             </div>
 
             <p>
@@ -655,11 +645,7 @@ export default function WorkspacePage() {
             Inicio de sesión con Google
           </p>
 
-          <h2 id="access-title">
-            Acceso simple.
-            <br />
-            <em>Tu espacio protegido.</em>
-          </h2>
+          <h2 id="access-title"><ReactiveText text="Acceso simple." /><br /><em><ReactiveText text="Tu espacio protegido." delay={200} /></em></h2>
 
           <p>
             LearciNet Workspace utiliza Google Sign-In para autenticar usuarios
@@ -682,11 +668,7 @@ export default function WorkspacePage() {
             LearciNet Workspace
           </p>
 
-          <h2 id="workspace-cta-title">
-            Dale espacio
-            <br />
-            <span>a tu siguiente paso.</span>
-          </h2>
+          <h2 id="workspace-cta-title"><ReactiveText text="Dale espacio" /><br /><span><ReactiveText text="a tu siguiente paso." delay={200} /></span></h2>
 
           <p>
             Empieza con Smart Mail y descubre un ecosistema diseñado para

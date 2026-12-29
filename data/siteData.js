@@ -57,7 +57,7 @@ export const siteData = {
       href: "https://play.google.com/store/apps/details?id=com.learcinet.rodadasmexas",
     },
     {
-      title: "SENTINELA",
+      title: "Sentinela",
       short: "S",
       type: "AUTOMATION",
       category: "Validación de datos · Python",

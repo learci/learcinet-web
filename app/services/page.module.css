@@ -36,7 +36,7 @@
 .statementArt img { display: block; width: 115%; margin-left: -5%; height: auto; mix-blend-mode: screen; mask-image: radial-gradient(ellipse, #000 35%, transparent 72%); }
 .page .statementCopy h2 { font-size: clamp(2rem, 3.2vw, 3rem); }
 .statementCopy > p:not(:first-child) { color: var(--muted); line-height: 1.8; font-size: 1rem; margin-block: 24px; }
-.methodBand { background: #0c1322; border-block: 1px solid var(--line); }
+.methodBand { background: rgba(12, 19, 34, .62); border-block: 1px solid var(--line); }
 .section { padding-block: 90px; }
 .twoColumnHeading { display: grid; grid-template-columns: 1.2fr 1fr; align-items: end; gap: 60px; margin-bottom: 48px; }
 .twoColumnHeading > p { max-width: 370px; color: var(--muted); font-size: 1rem; line-height: 1.85; margin-bottom: 0; }

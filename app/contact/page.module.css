@@ -154,8 +154,7 @@
       circle at 70% 88%,
       rgba(120, 98, 255, 0.08),
       transparent 33%
-    ),
-    var(--bg);
+    );
 
   color: var(--ink);
 }
@@ -641,7 +640,7 @@
 .channels {
   padding-block: 110px;
 
-  background: var(--bg);
+  background: transparent;
 
   color: var(--ink);
 }
@@ -847,7 +846,7 @@
 .process {
   padding-block: 110px;
 
-  background: #0b1120;
+  background: rgba(11, 17, 32, 0.62);
 
   border-block: 1px solid var(--line);
 }
@@ -947,7 +946,7 @@
   align-items: center;
   justify-content: center;
 
-  background: var(--bg);
+  background: transparent;
 
   color: var(--ink);
 

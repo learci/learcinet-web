@@ -1103,7 +1103,7 @@
 ========================================================= */
 
 .featureBand {
-  background: #0b1221;
+  background: rgba(11, 18, 33, 0.62);
 
   border-block:
     1px solid var(--line);
